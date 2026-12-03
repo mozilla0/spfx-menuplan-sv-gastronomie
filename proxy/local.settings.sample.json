@@ -1,0 +1,22 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+
+    "QNIPS_AUTH_HEADER": "<Authorization-Header des NewIdentity-Requests, siehe README>",
+    "QNIPS_API_KEY": "",
+    "FIREBASE_API_KEY": "<apiKey aus der Firebase-Konfiguration der Website, siehe README>",
+
+    "QNIPS_API_BASE": "https://apps-live-eu.qnips.com/cons/api",
+    "QNIPS_BRAND": "svgroupch",
+    "FIREBASE_PROJECT_ID": "qnips-sv-group-ch",
+    "FIRESTORE_DATABASE": "(default)",
+    "CACHE_MINUTES": "30",
+    "ALLOW_DEBUG": "false"
+  },
+  "Host": {
+    "CORS": "https://localhost:4321,https://<tenant>.sharepoint.com",
+    "CORSCredentials": true
+  }
+}

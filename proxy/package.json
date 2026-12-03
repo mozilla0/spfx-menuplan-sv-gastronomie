@@ -1,0 +1,24 @@
+{
+  "name": "sv-menuplan-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Azure Function, die Menüpläne von sv-gastronomie.ch (qnips) lädt und normalisiert für das SPFx-Webpart bereitstellt.",
+  "main": "dist/src/functions/*.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prestart": "npm run clean && npm run build",
+    "start": "func start",
+    "test": "npm run clean && tsc && node --test dist/test/*.test.js"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "~5.8.0"
+  }
+}

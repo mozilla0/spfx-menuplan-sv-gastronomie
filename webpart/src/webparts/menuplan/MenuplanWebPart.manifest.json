@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "ecd66d15-2b39-4284-ba10-ade193ab5b26",
+  "alias": "MenuplanWebPart",
+  "componentType": "WebPart",
+
+  // The "*" signifies that the version should be taken from the package.json
+  "version": "*",
+  "manifestVersion": 2,
+
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "SharePointFullPage", "TeamsTab"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70", // Advanced
+    "group": { "default": "Advanced" },
+    "title": { "default": "Menüplan SV Gastronomie" },
+    "description": { "default": "Zeigt die Menüpläne eines SV-Restaurants für diese und nächste Woche an." },
+    "officeFabricIconFontName": "EatDrink",
+    "properties": {
+      "title": "Menüplan",
+      "dataSource": "demo",
+      "proxyUrl": "",
+      "appIdUri": "",
+      "storeName": "KVSE, Le KLU, Emmenbrücke",
+      "menuName": "Mittagsmenü",
+      "language": "de-CH",
+      "showPrices": true,
+      "hidePastDays": false
+    }
+  }]
+}

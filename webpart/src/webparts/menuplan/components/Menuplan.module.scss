@@ -1,0 +1,181 @@
+@use '@fluentui/react/dist/sass/References.scss' as *;
+
+.menuplan {
+  color: var(--mp-bodyText, #{$ms-color-neutralPrimary});
+  font-family: inherit;
+}
+
+.titleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.subtitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  color: var(--mp-bodySubtext, #{$ms-color-neutralSecondary});
+  font-size: 14px;
+}
+
+.subtitleIcon {
+  color: var(--mp-accent, #{$ms-color-themePrimary});
+}
+
+.websiteLink {
+  font-size: 13px;
+}
+
+.notice {
+  margin-bottom: 12px;
+}
+
+.spinner {
+  padding: 24px 0;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  padding-top: 12px;
+}
+
+.day {
+  border: 1px solid var(--mp-border, #{$ms-color-neutralLight});
+  border-radius: 8px;
+  background: var(--mp-cardBackground, #{$ms-color-white});
+  padding: 12px 14px;
+  min-width: 0;
+}
+
+.today {
+  border-color: var(--mp-accent, #{$ms-color-themePrimary});
+  box-shadow: 0 0 0 1px var(--mp-accent, #{$ms-color-themePrimary});
+}
+
+.dayHeader {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--mp-border, #{$ms-color-neutralLight});
+}
+
+.weekday {
+  font-weight: 600;
+  font-size: 15px;
+  text-transform: capitalize;
+}
+
+.date {
+  color: var(--mp-bodySubtext, #{$ms-color-neutralSecondary});
+  font-size: 13px;
+}
+
+.todayBadge {
+  margin-left: auto;
+  padding: 1px 8px;
+  border-radius: 10px;
+  background: var(--mp-accent, #{$ms-color-themePrimary});
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.category + .category {
+  margin-top: 10px;
+}
+
+.categoryName {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--mp-accent, #{$ms-color-themePrimary});
+}
+
+.items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+
+  & + & {
+    border-top: 1px dashed var(--mp-border, #{$ms-color-neutralLight});
+  }
+}
+
+.itemText {
+  min-width: 0;
+}
+
+.itemName {
+  font-weight: 600;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.itemDescription {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--mp-bodySubtext, #{$ms-color-neutralSecondary});
+  overflow-wrap: anywhere;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.tag {
+  padding: 0 6px;
+  border-radius: 4px;
+  background: var(--mp-accentLight, #{$ms-color-themeLighterAlt});
+  font-size: 11px;
+  line-height: 18px;
+}
+
+.prices {
+  flex-shrink: 0;
+  text-align: right;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.price {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.priceLabel {
+  color: var(--mp-bodySubtext, #{$ms-color-neutralSecondary});
+}
+
+.empty {
+  font-size: 13px;
+  color: var(--mp-bodySubtext, #{$ms-color-neutralSecondary});
+}

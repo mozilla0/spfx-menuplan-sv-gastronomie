@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "Menüplan SV Gastronomie",
+    "id": "41d0ad3a-9bb2-4e17-8957-ab01fc62820b",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Matthias Hummler",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Zeigt die Menüpläne eines SV-Restaurants für diese und nächste Woche an."
+      },
+      "longDescription": {
+        "default": "Webpart, das die Menüpläne von sv-gastronomie.ch (z. B. Le KLU im KSVE Emmenbrücke) über einen Azure-Function-Proxy lädt und für diese und nächste Woche anzeigt."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "webApiPermissionRequests": [
+      {
+        "resource": "SV Menuplan Proxy",
+        "scope": "user_impersonation"
+      }
+    ],
+    "features": [
+      {
+        "title": "Menüplan SV Gastronomie",
+        "description": "Webpart Menüplan SV Gastronomie",
+        "id": "c79928a6-7616-49d6-989a-2a9016c91d8e",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-menuplan-sv-gastronomie.sppkg"
+  }
+}
